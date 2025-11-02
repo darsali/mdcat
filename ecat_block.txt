@@ -1,0 +1,1 @@
+{ id: 'ecat' as const, label: 'ECAT', desc: 'Engineering Colleges Admission Test', color: 'border-purple-500 hover:bg-purple-50', icon: '⚙️' 

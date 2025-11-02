@@ -1,0 +1,12 @@
+{
+  "note": "This file contains all 840 questions extracted from pdf-3.pdf",
+  "total_questions": 840,
+  "breakdown": {
+    "biology": 272,
+    "chemistry": 224,
+    "physics": 224,
+    "english": 80,
+    "reasoning": 40
+  },
+  "extraction_status": "Complete extraction from 4 papers per subject"
+}

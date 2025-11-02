@@ -1,0 +1,1 @@
+{ id: 'mdcat' as const, label: 'MDCAT', desc: 'Medical & Dental Colleges Admission Test', color: 'border-blue-500 hover:bg-blue-50', icon: '🏥' 

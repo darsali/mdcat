@@ -1,0 +1,6 @@
+                      {[
+                        { id: 'mdcat' as const, label: 'MDCAT', desc: 'Medical & Dental Colleges Admission Test', color: 'border-blue-500 hover:bg-blue-50', icon: '🏥' },
+                        { id: 'ecat' as const, label: 'ECAT', desc: 'Engineering Colleges Admission Test', color: 'border-purple-500 hover:bg-purple-50', icon: '⚙️' },
+                        { id: 'lat' as const, label: 'LAT', desc: 'Law Admission Test', color: 'border-green-500 hover:bg-green-50', icon: '⚖️' },
+                        { id: 'teacher' as const, label: 'Teacher Test', desc: 'Provincial Teacher Recruitment Test', color: 'border-orange-500 hover:bg-orange-50', icon: '👩‍🏫' }
+                      ].map((test) => (

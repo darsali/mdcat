@@ -1,0 +1,1 @@
+{ id: 'lat' as const, label: 'LAT', desc: 'Law Admission Test', color: 'border-green-500 hover:bg-green-50', icon: '⚖️' 

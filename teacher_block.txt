@@ -1,0 +1,1 @@
+{ id: 'teacher' as const, label: 'Teacher Test', desc: 'Provincial Teacher Recruitment Test', color: 'border-orange-500 hover:bg-orange-50', icon: '👩‍🏫' }
